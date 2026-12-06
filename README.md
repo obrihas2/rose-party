@@ -6,12 +6,15 @@
 
 **Every League of Legends skin, right from champion select.**
 
-[![Installer](https://img.shields.io/badge/Installer-Windows-32A832)](https://github.com/obrihas2/rose-party/releases/latest) [![Downloads](https://img.shields.io/github/downloads/obrihas2/rose-party/total?color=32A832&label=Downloads&cacheSeconds=86400)](https://github.com/obrihas2/rose-party/releases/latest) [![Discord](https://img.shields.io/discord/1490473857075642621?color=32A832&logo=discord&logoColor=white&label=Discord)](https://discord.com/invite/roseskins) [![Ko-Fi](https://img.shields.io/badge/KoFi-Donate-C03030?logo=ko-fi&logoColor=white)](https://ko-fi.com/roseapp) [![License](https://img.shields.io/badge/License-MIT-C03030)](LICENSE)
+[![Installer](https://img.shields.io/badge/Installer-Windows-32A832)](https://github.com/Alban1911/Rose/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Alban1911/Rose/total?color=32A832&label=Downloads&cacheSeconds=86400)](https://github.com/Alban1911/Rose/releases/latest) [![Discord](https://img.shields.io/discord/1490473857075642621?color=32A832&logo=discord&logoColor=white&label=Discord)](https://discord.com/invite/roseskins) [![Ko-Fi](https://img.shields.io/badge/KoFi-Donate-C03030?logo=ko-fi&logoColor=white)](https://ko-fi.com/roseapp) [![License](https://img.shields.io/badge/License-MIT-C03030)](LICENSE)
 
 </div>
 
 > [!CAUTION]
-> `roseskin.xyz` has nothing to do with Rose, and **its download contains malware**. If you installed anything from it, reinstall Windows. Rose is only distributed through [GitHub Releases](https://github.com/obrihas2/rose-party/releases/latest).
+> **Rose no longer works** since the recent Vanguard update, and there is no ETA for a fix. Personally, I think League modding is over.
+
+> [!CAUTION]
+> `roseskin.xyz` has nothing to do with Rose, and **its download contains malware**. If you installed anything from it, reinstall Windows. Rose is only distributed through [GitHub Releases](https://github.com/Alban1911/Rose/releases/latest).
 
 Rose is a free, open-source skin changer. It sits in the system tray, adds its menus to the League client, and applies the skin you hover in champion select when the game loads. Only you see the skin (and your friends, with Party Mode), and gameplay doesn't change: Rose gives **no competitive advantage**.
 
@@ -19,7 +22,7 @@ Rose is a free, open-source skin changer. It sits in the system tray, adds its m
 
 - **Every skin, chroma and form**, picked straight from champion select
 - **Custom mods**: skins, maps, fonts, announcers and more (`.fantome`, `.zip`, `.modpkg`)
-- **Party Mode**: friends running Rose see each other's skins in game — on by default, shared room built in (see [Party Mode](docs/party-mode-shared-room.md))
+- **Party Mode**: friends running Rose see each other's skins in game
 - **Random and Historic** skin picks, and the skin's name on the loading screen
 - **22 languages**, following your League client
 - **Free**: if you paid for Rose, you got scammed 💀
@@ -27,7 +30,7 @@ Rose is a free, open-source skin changer. It sits in the system tray, adds its m
 ## Install
 
 1. Install **[LTK Manager](https://github.com/LeagueToolkit/ltk-manager/releases)**, which Rose applies skins through. You never have to open it.
-2. Download and run the [**latest Rose installer**](https://github.com/obrihas2/rose-party/releases/latest).
+2. Download and run the [**latest Rose installer**](https://github.com/Alban1911/Rose/releases/latest).
 3. Start Rose, then hover a skin in champion select.
 
 Rose needs Windows 10 or 11 and updates itself.
